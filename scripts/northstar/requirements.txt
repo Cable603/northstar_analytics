@@ -1,0 +1,9 @@
+# Northstar Outfitters analytics project dependencies.
+# This scaffold lists tools planned for later implementation sessions.
+# Install from the project root with: pip install -r scripts/northstar/requirements.txt
+
+pandas
+numpy
+matplotlib
+seaborn
+SQLAlchemy
